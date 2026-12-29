@@ -9,7 +9,7 @@ gem 'solidus', github: 'solidusio/solidus', branch: branch
 # The solidus_frontend gem has been pulled out since v3.2
 gem 'solidus_frontend'
 
-rails_requirement_string = ENV.fetch('RAILS_VERSION', '~> 7.1')
+rails_requirement_string = "~> #{ENV.fetch('RAILS_VERSION', '7.1')}"
 gem 'rails', rails_requirement_string
 
 # Provides basic authentication functionality for testing parts of your engine
